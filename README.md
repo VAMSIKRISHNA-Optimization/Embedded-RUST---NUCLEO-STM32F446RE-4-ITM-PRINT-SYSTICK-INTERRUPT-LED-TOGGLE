@@ -1,0 +1,2 @@
+# Embedded-RUST---NUCLEO-STM32F446RE-4-ITM-PRINT-SYSTICK-INTERRUPT-LED-TOGGLE
+A bare-metal Rust firmware for ARM Cortex-M microcontrollers featuring SysTick-driven multitasking. This project demonstrates peripheral initialization, LED control, and real-time debugging via ITM/SWO stimulus ports. It showcases a clean, no_std architecture with custom modules for GPIO, register mapping, and hardware abstraction.
